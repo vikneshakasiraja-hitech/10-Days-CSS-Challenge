@@ -1,0 +1,41 @@
+body {
+    text-align: center;
+    margin-top: 100px;
+}
+
+button {
+    padding: 20px 40px;
+    margin: 25px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+.btn1 {
+    background-color: blue;
+    color: white;
+}
+
+.btn1:hover {
+    background-color: green;
+}
+
+.btn2 {
+    background-color: orange;
+    color: white;
+}
+
+.btn2:hover {
+    transform: scale(1.2);
+}
+
+.btn3 {
+    background-color: purple;
+    color: white;
+}
+
+.btn3:hover {
+    transform: rotate(20deg);
+}
