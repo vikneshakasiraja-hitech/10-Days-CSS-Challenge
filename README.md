@@ -40,7 +40,3 @@ Repository Structure
 - Day 8/
 - Day 9/
 - Day 10/
-
-Author
-
-Vikneshakasiraja
